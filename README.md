@@ -146,7 +146,7 @@ Late deliveries were associated with approximately 6.75 times the negative revie
 
 This is an observed relationship and should not be interpreted as proof of causation.
 
-### ### Finding 5: Regional Delivery Differences
+### Finding 5: Regional Delivery Differences
 
 Late delivery performance varied across Brazilian states.
 
