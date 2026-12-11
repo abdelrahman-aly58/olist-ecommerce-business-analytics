@@ -146,16 +146,20 @@ Late deliveries were associated with approximately 6.75 times the negative revie
 
 This is an observed relationship and should not be interpreted as proof of causation.
 
-### Finding 5: Regional Delivery Differences
+### ### Finding 5: Regional Delivery Differences
 
 Late delivery performance varied across Brazilian states.
 
-Alagoas (AL) had the highest late delivery rate among the states analyzed, at 21.46%.
+Alagoas (AL) had the highest late delivery rate at **21.46%**.
 
-São Paulo (SP) and Rio de Janeiro (RJ) had the highest numbers of late deliveries, with 1,817 and 1,495 respectively.
+São Paulo (SP) and Rio de Janeiro (RJ) recorded the highest numbers of late deliveries:
 
-These findings suggest that delivery performance should be evaluated using both late delivery rates and absolute late delivery counts.
+- **São Paulo (SP):** 1,817 late deliveries, representing **27.82%** of all late orders.
+- **Rio de Janeiro (RJ):** 1,495 late deliveries, representing **22.89%** of all late orders.
 
+**Together, SP and RJ accounted for 50.71% of all late deliveries across the 27 Brazilian states.**
+
+These findings highlight the importance of distinguishing between late delivery rates and the contribution of each state to total late deliveries. Although Alagoas had the highest late delivery rate, São Paulo and Rio de Janeiro accounted for the largest shares of late deliveries.
 ### Finding 6: Credit Cards Dominated Payment Value
 
 Recorded customer payments totaled R$15.38M.
